@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;600;900&family=DM+Sans:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: #fafafa;
+  color: #232323;
+  font-family: 'DM Sans', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 2px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fafafa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ac8c66;
+  border-radius: 1px;
+}
+
+/* Typography utilities */
+.text-reveal {
+  overflow: hidden;
+}
+
+.text-reveal .char {
+  display: inline-block;
+  transform: translateY(100%);
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Grid utilities */
+.grid-auto-fit {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* Image hover effects */
+.image-hover {
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.image-hover:hover {
+  transform: scale(0.98);
+  filter: brightness(0.8);
+}
+
+/* Custom cursor for project hover */
+.cursor-project {
+  cursor: none;
+}
+
+.project-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 120px;
+  background: #ac8c66;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fafafa;
+  font-family: 'Darker Grotesque', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-cursor.active {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Zoom cursor */
+.cursor-zoom-in {
+  cursor: zoom-in;
+}
+
+.cursor-zoom-out {
+  cursor: zoom-out;
+}
+
+/* Lightbox styles */
+.lightbox-overlay {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.lightbox-content {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.lightbox-content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.lightbox-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.lightbox-content::-webkit-scrollbar-thumb {
+  background: #ac8c66;
+  border-radius: 2px;
+}
+
+.lightbox-content::-webkit-scrollbar-thumb:hover {
+  background: #9a7a5a;
+}
+
+/* Close button animation */
+.lightbox-close {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.lightbox-close:hover {
+  transform: rotate(90deg);
+  background-color: #232323 !important;
+}
+
+/* Button hover effects */
+.lightbox-button {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lightbox-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.lightbox-button:hover::before {
+  left: 100%;
+}
+
+/* Responsive lightbox */
+@media (max-width: 1024px) {
+  .lightbox-content {
+    grid-template-columns: 1fr;
+    max-height: 95vh;
+  }
+}
+
+@media (max-width: 640px) {
+  .lightbox-content {
+    margin: 1rem;
+    border-radius: 0.5rem;
+  }
+  
+  .project-cursor {
+    display: none;
+  }
+  
+  .cursor-project {
+    cursor: pointer;
+  }
+}
+
+/* Lenis smooth scroll */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}

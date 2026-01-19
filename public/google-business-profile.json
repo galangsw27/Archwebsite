@@ -1,0 +1,49 @@
+{
+  "name": "ADA Studio",
+  "description": "Jasa arsitek profesional di Situbondo yang menyediakan layanan desain rumah, renovasi, dan pembangunan berkualitas tinggi. Where design meets craftsmanship ✨",
+  "address": {
+    "street": "Perum. Green View Residence, blok Mawar 19",
+    "city": "Situbondo",
+    "state": "Jawa Timur",
+    "zipCode": "68300",
+    "country": "Indonesia"
+  },
+  "phone": "+62-xxx-xxxx-xxxx",
+  "website": "https://adastudio.com",
+  "email": "hello@adastudio.com",
+  "categories": [
+    "Architect",
+    "Building Design Company",
+    "Interior Designer",
+    "Construction Company",
+    "Home Builder"
+  ],
+  "services": [
+    "Jasa Desain Rumah",
+    "Jasa Renovasi Rumah", 
+    "Jasa Desain Interior",
+    "Jasa Pembangunan",
+    "Konsultasi Arsitektur"
+  ],
+  "hours": {
+    "monday": "08:00-17:00",
+    "tuesday": "08:00-17:00", 
+    "wednesday": "08:00-17:00",
+    "thursday": "08:00-17:00",
+    "friday": "08:00-17:00",
+    "saturday": "08:00-17:00",
+    "sunday": "Closed"
+  },
+  "socialMedia": {
+    "instagram": "https://www.instagram.com/adastudio_/?hl=en",
+    "tiktok": "https://www.tiktok.com/@adastudio_arch"
+  },
+  "keywords": [
+    "jasa arsitek situbondo",
+    "arsitek situbondo", 
+    "desain rumah situbondo",
+    "renovasi rumah situbondo",
+    "desain interior situbondo",
+    "jasa bangun rumah situbondo"
+  ]
+}
