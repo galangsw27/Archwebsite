@@ -15,7 +15,7 @@ const projects = [
     location: 'SITUBONDO, JAWA TIMUR',
     year: '2025',
     category: 'RESIDENTIAL',
-    image: '/assets/project1.webp',
+    image: '/assets/Project1.webp',
     description: 'Desain rumah minimalis modern dengan konsep open space dan pencahayaan alami yang optimal.'
   },
   {
@@ -24,7 +24,7 @@ const projects = [
     location: 'SITUBONDO, JAWA TIMUR',
     year: '2025',
     category: 'RESIDENTIAL',
-    image: '/assets/project2.webp',
+    image: '/assets/Project2.webp',
     description: 'Villa dengan desain tropis contemporary yang memadukan unsur alam dan modernitas.'
   },
   {
@@ -33,7 +33,7 @@ const projects = [
     location: 'SITUBONDO, JAWA TIMUR',
     year: '2025',
     category: 'COMMERCIAL',
-    image: '/assets/project3.webp',
+    image: '/assets/Project3.webp',
     description: 'Desain kantor modern dengan konsep workspace yang produktif dan nyaman.'
   },
   {
@@ -42,7 +42,7 @@ const projects = [
     location: 'SAMARINDA',
     year: '2023',
     category: 'RESIDENTIAL',
-    image: '/assets/project4.webp',
+    image: '/assets/Project4.webp',
     description: 'Rumah keluarga dengan desain fungsional yang mengutamakan kenyamanan dan privasi.'
   },
   {
@@ -51,7 +51,7 @@ const projects = [
     location: 'PONOROGO, JAWA TIMUR',
     year: '2023',
     category: 'RENOVATION',
-    image: '/assets/project5.webp',
+    image: '/assets/Project5.webp',
     description: 'Transformasi rumah lama menjadi hunian modern dengan tetap mempertahankan karakter asli.'
   },
   {
@@ -60,7 +60,7 @@ const projects = [
     location: 'SITUBONDO, JAWA TIMUR',
     year: '2024',
     category: 'INTERIOR',
-    image: '/assets/project6.webp',
+    image: '/assets/Project6.webp',
     description: 'Interior cafe dengan konsep industrial modern yang menciptakan suasana hangat dan nyaman.'
   }
 ]
